@@ -14,7 +14,7 @@ Fixes for the Tasks tab and the handoff view, and agent-chatter phrases in five 
 - German agent-chatter phrases (`noise-lang/de.json`) (#142, thanks @daocuong11).
 - Spanish, Hindi and Portuguese agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`) (#143, #148, #145, thanks @daocuong11).
 ### Changed
-- Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage (#150).
+- Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage (#150). `npm run build` clears the compiled language folder first, so a language file removed from `src/` cannot linger in `dist/`.
 ### Tests
 - Language noise test cases moved to one file per language (`tests/fixtures/noise-lang/<code>.json`: `match`, `keep`, optional `eval`), so language PRs no longer conflict in the shared test and eval files. Same 96 eval items and the same results (#157).
 ## [0.17.1] — 2026-11-25 — Contributors

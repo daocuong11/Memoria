@@ -53,7 +53,7 @@
     "url": "https://github.com/xinzzu"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.engine.json",
+    "build": "node -e \"require('fs').rmSync('dist/engine/extract/noise-lang',{recursive:true,force:true})\" && tsc -p tsconfig.engine.json",
     "dev": "tsc -p tsconfig.engine.json --watch",
     "scan": "node dist/engine/index.js scan",
     "recall": "node dist/engine/index.js recall",
