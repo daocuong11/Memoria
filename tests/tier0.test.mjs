@@ -117,7 +117,7 @@ test("heuristicExtract: pesan role tool dilewati, ucapan user diberi sinyal user
 });
 
 test("eval set: precision active >= 0.9, noise terbuang >= 0.9, memori bertahan >= 0.9", () => {
-  const items = JSON.parse(fs.readFileSync(new URL("./fixtures/heuristic-eval.json", import.meta.url), "utf8")).items;
+  const items = evalMod.loadEvalItems();
   const r = evalMod.evaluate(items);
   assert.ok(r.activePrecision >= 0.9, `active precision ${r.activePrecision}`);
   assert.ok(r.noiseRemoved >= 0.9, `noise removed ${r.noiseRemoved}`);

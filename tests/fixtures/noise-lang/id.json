@@ -1,0 +1,14 @@
+{
+  "match": {
+    "Saya akan cek file konfigurasi dulu sebelum lanjut.": "agent-narration",
+    "Saya mulai kerjakan sambil build sebelumnya jalan.": "agent-narration",
+    "Mau saya lanjutkan jadi file PRD.md + skema SQL?": "offer-question",
+    "Semoga membantu ya kalau ada pertanyaan lagi.": "generic-agent",
+    "Sementara itu, kosongkan dulu kolomnya lalu coba lagi.": "agent-narration",
+    "Tolong tambahkan tombol share di halaman hasil.": "user-request"
+  },
+  "keep": [
+    "Lanjutan dari keputusan kemarin: indexer pakai Postgres, bukan polling.",
+    "12 - AI layer pakai OpenRouter untuk respons chat di tahap MVP."
+  ]
+}

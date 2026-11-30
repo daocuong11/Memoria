@@ -3,12 +3,21 @@ All notable changes to Memoria are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
+### Tests
+- Language noise test cases moved to one file per language (`tests/fixtures/noise-lang/<code>.json`: `match`, `keep`, optional `eval`), so language PRs no longer conflict in the shared test and eval files. Same 96 eval items and the same results.
+### Fixed
+- **Tasks tab: completed tasks were never listed.** Tasks the agent finished in its own todo list, or closed with a commit, are stored as done but the Completed column only showed tasks checked off by hand. They are listed now, and unchecking one reopens it as an open task.
+- **Handoff text was hard to read in the light theme** (light grey on white). It uses the normal text colour now, and the empty hint is translated instead of mixing English and Indonesian.
+- The handoff block's git section was titled in Indonesian ("Aktivitas Git Terbaru"); it now reads "Recent git activity" like the rest of the block.
 ### Changed
 - Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage.
 ### Added
 - Italian agent-chatter phrases (`noise-lang/it.json`) (#147, thanks @durgaprasad-mr).
 - German agent-chatter phrases (`noise-lang/de.json`) (#142, thanks @daocuong11).
-- Spanish and Hindi agent-chatter phrases (`noise-lang/es.json`, `hi.json`) (#143, #148, thanks @daocuong11).
+- Spanish, Hindi and Portuguese agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`) (#143, #148, #145, thanks @daocuong11).
+- Japanese agent-chatter phrases (`noise-lang/ja.json`) with character-based matching for languages
+  written without spaces (`"script": "cjk"`): polite leading fillers are stripped before `"at": "start"`
+  phrases, and `"at": "anywhere"` phrases of 6+ characters are matched as substrings (#151).
 ## [0.17.1] — 2026-11-25 — Contributors
 A small release with the first contributions after v0.17.0, all from @daocuong11, plus a release history on the website.
 ### Added

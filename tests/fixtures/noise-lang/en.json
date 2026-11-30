@@ -1,0 +1,16 @@
+{
+  "match": {
+    "Let me check the config file first.": "agent-narration",
+    "Let’s run the tests again now please.": "agent-narration",
+    "Okay, now I will update the handler for login.": "agent-narration",
+    "Would you like me to add tests for the parser too?": "offer-question",
+    "Deployed the fix; hope this helps with the release.": "generic-agent",
+    "Use offset and limit parameters to read specific portions of the file.": "generic-agent"
+  },
+  "keep": [
+    "Readings from the sensor are stored in Postgres daily.",
+    "Let measure performance with a benchmark before merge.",
+    "Use pnpm workspaces because they are faster here.",
+    "Checkout uses Stripe; refunds go through the admin panel."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "match": {
+    "Fammi dare un’occhiata al file di configurazione.": "agent-narration",
+    "Vuoi che aggiunga un test per il parser?": "offer-question",
+    "Ho aggiornato la documentazione. Spero che ti sia utile.": "generic-agent"
+  },
+  "keep": [
+    "Abbiamo deciso di usare PostgreSQL per salvare le sessioni.",
+    "Ora il parser accetta anche i file senza intestazione."
+  ],
+  "eval": [
+    {
+      "kind": "fact",
+      "label": "noise",
+      "content": "Fammi dare un’occhiata al file di configurazione."
+    },
+    {
+      "kind": "task_pending",
+      "label": "noise",
+      "content": "Vuoi che aggiunga un test per il parser?"
+    },
+    {
+      "kind": "fact",
+      "label": "noise",
+      "content": "Ho aggiornato la documentazione. Spero che ti sia utile."
+    },
+    {
+      "kind": "decision",
+      "label": "memory",
+      "content": "Abbiamo deciso di usare PostgreSQL per salvare le sessioni."
+    }
+  ]
+}

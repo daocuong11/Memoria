@@ -29,8 +29,18 @@ export function evaluate(items) {
   };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+/** The shared set plus each language's "eval" examples
+ * (tests/fixtures/noise-lang/<code>.json). */
+export function loadEvalItems() {
   const items = JSON.parse(fs.readFileSync(path.join(root, "tests/fixtures/heuristic-eval.json"), "utf8")).items;
+  const dir = path.join(root, "tests/fixtures/noise-lang");
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : []) {
+    items.push(...(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")).eval || []));
+  }
+  return items;
+}
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const items = loadEvalItems();
   const r = evaluate(items);
   const pct = (x) => (x * 100).toFixed(1) + "%";
   console.log(`items           ${items.length}`);

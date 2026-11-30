@@ -1,0 +1,32 @@
+{
+  "match": {
+    "Laissez-moi vérifier le fichier de configuration d'abord.": "agent-narration",
+    "Je vais d'abord vérifier le handler de connexion.": "agent-narration",
+    "Je suis en train de lire le code source.": "agent-narration",
+    "Voulez-vous que je continue avec les tests ?": "offer-question",
+    "Faut-il que je relance la compilation ?": "offer-question",
+    "Si vous avez besoin d'aide, n'hésitez pas à me dire.": "generic-agent",
+    "J'espère que cela vous aidera pour la mise en production.": "generic-agent",
+    "Pouvez-vous ajouter un bouton de partage sur la page ?": "user-request",
+    "Aidez-moi à corriger ce test qui échoue.": "user-request",
+    "S'il vous plaît, créez un fichier README pour ce dossier.": "user-request"
+  },
+  "keep": [
+    "Je vais en réunion avec l'équipe à 10 heures.",
+    "Ajoutez une colonne à la table des utilisateurs avant la démo.",
+    "Je teste le nouveau framework cette semaine.",
+    "La vérification des logs prend du temps avant chaque déploiement."
+  ],
+  "eval": [
+    {
+      "kind": "fact",
+      "label": "noise",
+      "content": "Laissez-moi vérifier le fichier de configuration avant de continuer."
+    },
+    {
+      "kind": "decision",
+      "label": "memory",
+      "content": "On a décidé d'utiliser PostgreSQL plutôt que MySQL pour les données de session."
+    }
+  ]
+}
