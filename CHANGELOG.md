@@ -3,21 +3,21 @@ All notable changes to Memoria are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
-### Tests
-- Language noise test cases moved to one file per language (`tests/fixtures/noise-lang/<code>.json`: `match`, `keep`, optional `eval`), so language PRs no longer conflict in the shared test and eval files. Same 96 eval items and the same results.
+## [0.17.2] — 2026-11-29 — Languages
+Fixes for the Tasks tab and the handoff view, and agent-chatter phrases in seven more languages from contributors, including the first language written without spaces (Japanese). No schema or sync changes.
 ### Fixed
-- **Tasks tab: completed tasks were never listed.** Tasks the agent finished in its own todo list, or closed with a commit, are stored as done but the Completed column only showed tasks checked off by hand. They are listed now, and unchecking one reopens it as an open task.
-- **Handoff text was hard to read in the light theme** (light grey on white). It uses the normal text colour now, and the empty hint is translated instead of mixing English and Indonesian.
-- The handoff block's git section was titled in Indonesian ("Aktivitas Git Terbaru"); it now reads "Recent git activity" like the rest of the block.
-### Changed
-- Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage.
+- **Tasks tab: completed tasks were never listed.** Tasks the agent finished in its own todo list, or closed with a commit, are stored as done but the Completed column only showed tasks checked off by hand. They are listed now, and unchecking one reopens it as an open task (#155).
+- **Handoff text was hard to read in the light theme** (light grey on white). It uses the normal text colour now, and the empty hint is translated instead of mixing English and Indonesian (#155).
+- The handoff block's git section was titled in Indonesian ("Aktivitas Git Terbaru"); it now reads "Recent git activity" like the rest of the block (#154).
 ### Added
 - Italian agent-chatter phrases (`noise-lang/it.json`) (#147, thanks @durgaprasad-mr).
 - German agent-chatter phrases (`noise-lang/de.json`) (#142, thanks @daocuong11).
-- Spanish, Hindi and Portuguese agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`) (#143, #148, #145, thanks @daocuong11).
-- Japanese agent-chatter phrases (`noise-lang/ja.json`) with character-based matching for languages
-  written without spaces (`"script": "cjk"`): polite leading fillers are stripped before `"at": "start"`
-  phrases, and `"at": "anywhere"` phrases of 6+ characters are matched as substrings (#151).
+- Spanish, Hindi, Portuguese and Korean agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`, `ko.json`) (#143, #148, #145, #152, thanks @daocuong11).
+- Japanese agent-chatter phrases (`noise-lang/ja.json`) and character-based matching for languages written without spaces: a file can set `"script": "cjk"` (or `"thai"`) and polite `"fillers"`, and Japanese sentences are no longer archived as too short because each character now counts as a word (#156, thanks @TANGMAO-cat).
+### Changed
+- Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage (#150). `npm run build` clears the compiled language folder first, so a language file removed from `src/` cannot linger in `dist/`.
+### Tests
+- Language noise test cases moved to one file per language (`tests/fixtures/noise-lang/<code>.json`: `match`, `keep`, optional `eval`), so language PRs no longer conflict in the shared test and eval files. Same 96 eval items and the same results (#157); Japanese adds 3 more.
 ## [0.17.1] — 2026-11-25 — Contributors
 A small release with the first contributions after v0.17.0, all from @daocuong11, plus a release history on the website.
 ### Added

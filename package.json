@@ -1,6 +1,6 @@
 {
   "name": "@xinzzu/memoria",
-  "version": "0.17.1",
+  "version": "0.17.2",
   "description": "Local-first memory for AI coding tools: capture Claude Code, Codex, Gemini CLI, Copilot, Cursor and more, recall anywhere over MCP",
   "license": "MIT",
   "repository": {
@@ -53,7 +53,7 @@
     "url": "https://github.com/xinzzu"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.engine.json",
+    "build": "node -e \"require('fs').rmSync('dist/engine/extract/noise-lang',{recursive:true,force:true})\" && tsc -p tsconfig.engine.json",
     "dev": "tsc -p tsconfig.engine.json --watch",
     "scan": "node dist/engine/index.js scan",
     "recall": "node dist/engine/index.js recall",
