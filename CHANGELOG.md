@@ -4,7 +4,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 ## [0.17.2] — 2026-11-29 — Languages
-Fixes for the Tasks tab and the handoff view, and agent-chatter phrases in six more languages from contributors, including the first language written without spaces (Japanese). No schema or sync changes.
+Fixes for the Tasks tab and the handoff view, and agent-chatter phrases in seven more languages from contributors, including the first language written without spaces (Japanese). No schema or sync changes.
 ### Fixed
 - **Tasks tab: completed tasks were never listed.** Tasks the agent finished in its own todo list, or closed with a commit, are stored as done but the Completed column only showed tasks checked off by hand. They are listed now, and unchecking one reopens it as an open task (#155).
 - **Handoff text was hard to read in the light theme** (light grey on white). It uses the normal text colour now, and the empty hint is translated instead of mixing English and Indonesian (#155).
@@ -12,7 +12,7 @@ Fixes for the Tasks tab and the handoff view, and agent-chatter phrases in six m
 ### Added
 - Italian agent-chatter phrases (`noise-lang/it.json`) (#147, thanks @durgaprasad-mr).
 - German agent-chatter phrases (`noise-lang/de.json`) (#142, thanks @daocuong11).
-- Spanish, Hindi and Portuguese agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`) (#143, #148, #145, thanks @daocuong11).
+- Spanish, Hindi, Portuguese and Korean agent-chatter phrases (`noise-lang/es.json`, `hi.json`, `pt.json`, `ko.json`) (#143, #148, #145, #152, thanks @daocuong11).
 - Japanese agent-chatter phrases (`noise-lang/ja.json`) and character-based matching for languages written without spaces: a file can set `"script": "cjk"` (or `"thai"`) and polite `"fillers"`, and Japanese sentences are no longer archived as too short because each character now counts as a word (#156, thanks @TANGMAO-cat).
 ### Changed
 - Language noise files in `noise-lang/` are loaded automatically: a new language is one JSON file, with no registration line, so language PRs no longer conflict with each other. A malformed file is skipped with a warning instead of breaking triage (#150). `npm run build` clears the compiled language folder first, so a language file removed from `src/` cannot linger in `dist/`.
