@@ -36,7 +36,7 @@ npx @xinzzu/memoria@latest server   # then open http://127.0.0.1:48210
 
 <img src="docs/img/demo.gif" alt="Memoria demo: sessions become memories, then another tool recalls them over MCP" width="800">
 
-<sub>Capture in Claude Code, continue in Codex: the context comes with you. If Memoria saves you a re-explain, a star helps others find it.</sub>
+<sub>Capture in Claude Code, continue in Codex: the context comes with you. If Memoria saves you a re-explain, a star helps others find it. Tried it? <a href="https://github.com/xinzzu/Memoria/issues/132">Tell us what confused you</a>.</sub>
 
 </div>
 
@@ -499,6 +499,19 @@ for digest/scan/approval/draft events. Webhook secrets are stored encrypted when
 
 **UI language?**
 English by default; Bahasa Indonesia one click away in Settings.
+
+## Contributing
+
+Tried Memoria? Tell us what confused you in [#132](https://github.com/xinzzu/Memoria/issues/132), even a two-line comment helps.
+
+Good places to start, no deep knowledge of the code needed:
+
+- [#130](https://github.com/xinzzu/Memoria/issues/130): run the AppImage on Ubuntu 24.04, Fedora or another distro and report (no code).
+- [#128](https://github.com/xinzzu/Memoria/issues/128): agent-chatter phrases for your language, one JSON file. 11 languages so far, from contributors.
+- [#129](https://github.com/xinzzu/Memoria/issues/129): translate the dashboard into your language.
+- [#131](https://github.com/xinzzu/Memoria/issues/131): package Memoria for Homebrew or winget.
+
+Steps, checks and the PR checklist are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Documentation
 

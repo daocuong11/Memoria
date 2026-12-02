@@ -463,6 +463,19 @@ Notifications untuk event digest/scan/approval/draft. Secret webhook disimpan te
 **Bahasa UI?**
 English secara default; Bahasa Indonesia satu klik di Settings.
 
+## Kontribusi
+
+Sudah mencoba Memoria? Ceritakan bagian yang membingungkan di [#132](https://github.com/xinzzu/Memoria/issues/132), komentar dua baris pun sangat membantu.
+
+Tempat yang enak untuk mulai, tidak perlu paham kodenya:
+
+- [#130](https://github.com/xinzzu/Memoria/issues/130): jalankan AppImage di Ubuntu 24.04, Fedora atau distro lain, lalu laporkan (tanpa kode).
+- [#128](https://github.com/xinzzu/Memoria/issues/128): frasa obrolan agen untuk bahasamu, cukup satu file JSON. Sudah 11 bahasa dari kontributor.
+- [#129](https://github.com/xinzzu/Memoria/issues/129): terjemahkan dashboard ke bahasamu.
+- [#131](https://github.com/xinzzu/Memoria/issues/131): paketkan Memoria untuk Homebrew atau winget.
+
+Langkah, pengecekan dan checklist PR ada di [CONTRIBUTING.md](CONTRIBUTING.md) (bahasa Inggris).
+
 ## Dokumentasi
 
 - [README.md](README.md) — dokumentasi lengkap (English)

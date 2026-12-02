@@ -488,6 +488,19 @@ Memoria ट्रांसक्रिप्ट में limit संदेश 
 **UI की भाषा?**
 डिफ़ॉल्ट रूप से अंग्रेज़ी; Bahasa Indonesia Settings में एक क्लिक दूर।
 
+## योगदान
+
+Memoria आज़माया? [#132](https://github.com/xinzzu/Memoria/issues/132) में बताइए कि क्या उलझन भरा लगा, दो लाइन की टिप्पणी भी मदद करती है।
+
+शुरुआत के लिए अच्छी जगहें, कोड की गहरी जानकारी ज़रूरी नहीं:
+
+- [#130](https://github.com/xinzzu/Memoria/issues/130): Ubuntu 24.04, Fedora या किसी दूसरे distro पर AppImage चलाइए और रिपोर्ट कीजिए (कोड नहीं)।
+- [#128](https://github.com/xinzzu/Memoria/issues/128): अपनी भाषा के agent-chatter वाक्यांश, बस एक JSON फ़ाइल। अब तक योगदानकर्ताओं से 11 भाषाएँ।
+- [#129](https://github.com/xinzzu/Memoria/issues/129): डैशबोर्ड का अपनी भाषा में अनुवाद।
+- [#131](https://github.com/xinzzu/Memoria/issues/131): Homebrew या winget के लिए Memoria पैकेज करना।
+
+कदम, जाँच और PR चेकलिस्ट [CONTRIBUTING.md](CONTRIBUTING.md) में हैं (अंग्रेज़ी में)।
+
 ## दस्तावेज़
 
 - [ROADMAP.md](ROADMAP.md) — एक्ज़ीक्यूशन प्लान, चरण और मौजूदा स्थिति
