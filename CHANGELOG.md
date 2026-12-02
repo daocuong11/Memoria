@@ -3,6 +3,8 @@ All notable changes to Memoria are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
+### Added
+- More Japanese agent-chatter phrases: narration such as 今から確認します, offers ending in 〜しましょうか, and closers (#159, thanks @daocuong11).
 ### Docs
 - README (EN/ID/HI): a Contributing section pointing to first-run feedback (#132), the AppImage distro test (#130) and the other starter issues; the demo caption links to #132.
 ## [0.17.2] — 2026-11-29 — Languages
